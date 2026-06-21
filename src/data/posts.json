@@ -1,0 +1,5 @@
+[
+{"id":1,"title":"Introduction to React","category":"React","description":"Learn React fundamentals."},
+{"id":2,"title":"JavaScript ES6 Features","category":"JavaScript","description":"Explore modern JavaScript."},
+{"id":3,"title":"CSS Grid Layout","category":"CSS","description":"Responsive layouts using Grid."}
+]
